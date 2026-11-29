@@ -29,14 +29,14 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-dark.svg?v=921b5b74"><img src="assets/gallery-light.svg?v=462d2c0f" alt="ASCII gallery: knight, koi, El waving, campfire" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=5e98cdc5"><img src="generated/ticker-light.svg?v=d8b30edf" alt="Latest pushes" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=4ed0c0f8"><img src="generated/ticker-light.svg?v=44766009" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
-  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=a2590cc8"><img src="generated/repo-1-light.svg?v=91fba7fe" alt="my-portfolio" width="412"></picture></a>
+  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=2f2ca28a"><img src="generated/repo-1-light.svg?v=52a925dd" alt="my-portfolio" width="412"></picture></a>
   <a href="https://github.com/malemanape/ThriftBite"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=45924542"><img src="generated/repo-2-light.svg?v=8019623b" alt="ThriftBite" width="412"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/malemanape/webapp-secondserve"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=26a63474"><img src="generated/repo-3-light.svg?v=7956dced" alt="webapp-secondserve" width="412"></picture></a>
-  <a href="https://github.com/malemanape/Ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=6664138b"><img src="generated/repo-4-light.svg?v=a7731f92" alt="Ka-dugo" width="412"></picture></a>
+  <a href="https://github.com/malemanape/Ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=a725cb46"><img src="generated/repo-4-light.svg?v=ecf921d1" alt="Ka-dugo" width="412"></picture></a>
 </p>
 
 

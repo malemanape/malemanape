@@ -1,10 +1,10 @@
 {
   "latest_repo": {
-    "value": "my-portfolio",
-    "note": "My portfolio as a comic episode."
+    "value": "webapp-secondserve",
+    "note": "Pushed 10h ago"
   },
   "this_week": {
-    "value": "100 contributions",
+    "value": "145 contributions",
     "note": "Active 2 of the last 7 days"
   }
 }

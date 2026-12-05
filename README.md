@@ -29,13 +29,13 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-dark.svg?v=921b5b74"><img src="assets/gallery-light.svg?v=462d2c0f" alt="ASCII gallery: knight, koi, El waving, campfire" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=ca34e8fc"><img src="generated/ticker-light.svg?v=ed6a0170" alt="Latest pushes" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=4a4c5cea"><img src="generated/ticker-light.svg?v=afd1dfa0" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
   <a href="https://github.com/malemanape/webapp-secondserve"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=a76c4a92"><img src="generated/repo-1-light.svg?v=46f7d734" alt="webapp-secondserve" width="412"></picture></a>
-  <a href="https://github.com/malemanape/obsidian-sao-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=a1496b37"><img src="generated/repo-2-light.svg?v=39d37042" alt="obsidian-sao-ui" width="412"></picture></a>
+  <a href="https://github.com/malemanape/obsidian-sao-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=cf2436ac"><img src="generated/repo-2-light.svg?v=bf8cc8e7" alt="obsidian-sao-ui" width="412"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=57b9ae17"><img src="generated/repo-3-light.svg?v=02b86938" alt="my-portfolio" width="412"></picture></a>
+  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=721ff6e2"><img src="generated/repo-3-light.svg?v=1aeadc8b" alt="my-portfolio" width="412"></picture></a>
   <a href="https://github.com/malemanape/ThriftBite"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=606fe882"><img src="generated/repo-4-light.svg?v=bd9e8fc9" alt="ThriftBite" width="412"></picture></a>
 </p>
 

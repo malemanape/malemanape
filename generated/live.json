@@ -1,10 +1,10 @@
 {
   "latest_repo": {
-    "value": "webapp-secondserve",
-    "note": "Pushed 1d ago"
+    "value": "ariadne",
+    "note": "Follow the thread through any codebase. Paste a GitHub repo, explore its code as an interactive graph, and ask questions that light up the path."
   },
   "this_week": {
-    "value": "60 contributions",
-    "note": "Active 1 of the last 7 days"
+    "value": "190 contributions",
+    "note": "Active 3 of the last 7 days"
   }
 }

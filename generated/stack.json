@@ -18,7 +18,7 @@
     {
      "name": "Python",
      "level": 7,
-     "note": "Scripts and APIs now, AI work next"
+     "note": "APIs and AI work: Ariadne runs on it"
     },
     {
      "name": "JavaScript",
@@ -233,13 +233,8 @@
     {
      "label": "Built",
      "items": [
-      "Merlin, an AI desktop companion"
-     ]
-    },
-    {
-     "label": "Next build",
-     "items": [
-      "A RAG app"
+      "Merlin, an AI desktop companion",
+      "Ariadne, a RAG app that maps codebases"
      ]
     },
     {

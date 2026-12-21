@@ -29,13 +29,13 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-dark.svg?v=921b5b74"><img src="assets/gallery-light.svg?v=462d2c0f" alt="ASCII gallery: knight, koi, El waving, campfire" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=f12ccda1"><img src="generated/ticker-light.svg?v=d8c770b2" alt="Latest pushes" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=7625b807"><img src="generated/ticker-light.svg?v=13f0d54a" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
-  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=467ff30f"><img src="generated/repo-1-light.svg?v=16f54fb6" alt="ariadne" width="412"></picture></a>
-  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=55361b9a"><img src="generated/repo-2-light.svg?v=74d3065b" alt="my-portfolio" width="412"></picture></a>
+  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=712dcb15"><img src="generated/repo-1-light.svg?v=57c89678" alt="ariadne" width="412"></picture></a>
+  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=d4be9d1e"><img src="generated/repo-2-light.svg?v=8d015cd1" alt="my-portfolio" width="412"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=27d967fa"><img src="generated/repo-3-light.svg?v=febdc70f" alt="hapag" width="412"></picture></a>
+  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=1c074009"><img src="generated/repo-3-light.svg?v=1f445c9e" alt="hapag" width="412"></picture></a>
   <a href="https://github.com/malemanape/ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=fb95532a"><img src="generated/repo-4-light.svg?v=a8957f99" alt="ka-dugo" width="412"></picture></a>
 </p>
 

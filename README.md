@@ -35,7 +35,7 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
   <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=85e51296"><img src="generated/repo-2-light.svg?v=a99db888" alt="my-portfolio" width="412"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=1c074009"><img src="generated/repo-3-light.svg?v=1f445c9e" alt="hapag" width="412"></picture></a>
+  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=3498be92"><img src="generated/repo-3-light.svg?v=570176c0" alt="hapag" width="412"></picture></a>
   <a href="https://github.com/malemanape/ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=bf55df9f"><img src="generated/repo-4-light.svg?v=babe8766" alt="ka-dugo" width="412"></picture></a>
 </p>
 

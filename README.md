@@ -23,20 +23,20 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stats-dark.svg?v=3360faf7"><img src="assets/h-stats-light.svg?v=a9f79ca3" alt="Stats" width="830"></picture></h3>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/stats-dark.svg?v=148e98b4"><img src="generated/stats-light.svg?v=8d04b082" alt="Power level: aura rank, stats and top languages" width="830"></picture></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/streak-dark.svg?v=83b15c53"><img src="generated/streak-light.svg?v=fe8c3f44" alt="Contribution streak" width="830"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/year-dark.svg?v=7684abf8"><img src="generated/year-light.svg?v=15126935" alt="Contributions over the past year" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/year-dark.svg?v=3bc65f81"><img src="generated/year-light.svg?v=6cc57834" alt="Contributions over the past year" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-gallery-dark.svg?v=fa0ee676"><img src="assets/h-gallery-light.svg?v=df6e154a" alt="The gallery" width="830"></picture></h3>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-dark.svg?v=921b5b74"><img src="assets/gallery-light.svg?v=462d2c0f" alt="ASCII gallery: knight, koi, El waving, campfire" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=17da07ba"><img src="generated/ticker-light.svg?v=598e172c" alt="Latest pushes" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=840faa64"><img src="generated/ticker-light.svg?v=4badac3b" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
   <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=96c95d24"><img src="generated/repo-1-light.svg?v=60e7c3e9" alt="my-portfolio" width="412"></picture></a>
-  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=d7e3262e"><img src="generated/repo-2-light.svg?v=32f962ad" alt="ariadne" width="412"></picture></a>
+  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=dd7b9eef"><img src="generated/repo-2-light.svg?v=04b5c50b" alt="ariadne" width="412"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=950ea36f"><img src="generated/repo-3-light.svg?v=1d0c8858" alt="hapag" width="412"></picture></a>
-  <a href="https://github.com/malemanape/ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=a4ae0b4b"><img src="generated/repo-4-light.svg?v=e07f7a8b" alt="ka-dugo" width="412"></picture></a>
+  <a href="https://github.com/malemanape/ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=b90aecfb"><img src="generated/repo-4-light.svg?v=9201382f" alt="ka-dugo" width="412"></picture></a>
 </p>
 
 

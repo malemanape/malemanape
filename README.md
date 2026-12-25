@@ -29,9 +29,9 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-dark.svg?v=921b5b74"><img src="assets/gallery-light.svg?v=462d2c0f" alt="ASCII gallery: knight, koi, El waving, campfire" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=6b3d0cf2"><img src="generated/ticker-light.svg?v=ec387382" alt="Latest pushes" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=e206ccdf"><img src="generated/ticker-light.svg?v=7dd77bbf" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
-  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=f7629c58"><img src="generated/repo-1-light.svg?v=2c1c4532" alt="ariadne" width="412"></picture></a>
+  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=a52d4c35"><img src="generated/repo-1-light.svg?v=ec4b6599" alt="ariadne" width="412"></picture></a>
   <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=a5c8fffa"><img src="generated/repo-2-light.svg?v=3239a665" alt="my-portfolio" width="412"></picture></a>
 </p>
 <p align="center">

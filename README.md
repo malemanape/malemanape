@@ -32,10 +32,10 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=d266d941"><img src="generated/ticker-light.svg?v=4f59b586" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
   <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=abb9ad4d"><img src="generated/repo-1-light.svg?v=094f42b6" alt="ariadne" width="412"></picture></a>
-  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=b511db86"><img src="generated/repo-2-light.svg?v=bcd34d27" alt="my-portfolio" width="412"></picture></a>
+  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=cf4c7ee0"><img src="generated/repo-2-light.svg?v=9a50f646" alt="my-portfolio" width="412"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=b4dcb3ea"><img src="generated/repo-3-light.svg?v=f4b23bee" alt="hapag" width="412"></picture></a>
+  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=f22cbb10"><img src="generated/repo-3-light.svg?v=0a8ceb4f" alt="hapag" width="412"></picture></a>
   <a href="https://github.com/malemanape/ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=201c0870"><img src="generated/repo-4-light.svg?v=0c47bf88" alt="ka-dugo" width="412"></picture></a>
 </p>
 

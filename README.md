@@ -15,15 +15,15 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 
 *ἀρετή (arete): excellence, the full realization of one's potential. The idea I build around.*
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=2b6f65c3"><img src="assets/about-light.svg?v=0f61821d" alt="About El" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=55d26d33"><img src="assets/about-light.svg?v=ba4a9235" alt="About El" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg?v=8ac44398"><img src="assets/h-stack-light.svg?v=9d73c49c" alt="Stack" width="830"></picture></h3>
 <p align="center"><a href="https://elsteven-cruz.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/stack-dark.svg?v=f433958c"><img src="generated/stack-light.svg?v=582c1b18" alt="Stack: the languages and tools I build with" width="830"></picture></a></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stats-dark.svg?v=3360faf7"><img src="assets/h-stats-light.svg?v=a9f79ca3" alt="Stats" width="830"></picture></h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/stats-dark.svg?v=010203b0"><img src="generated/stats-light.svg?v=a1e369fa" alt="Power level: aura rank, stats and top languages" width="830"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/streak-dark.svg?v=e15eb01a"><img src="generated/streak-light.svg?v=9e1ed691" alt="Contribution streak" width="830"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/year-dark.svg?v=68b7e2a6"><img src="generated/year-light.svg?v=03a4450f" alt="Contributions over the past year" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/stats-dark.svg?v=8153a342"><img src="generated/stats-light.svg?v=9156df68" alt="Power level: aura rank, stats and top languages" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/streak-dark.svg?v=73c5dfa4"><img src="generated/streak-light.svg?v=480a0d6d" alt="Contribution streak" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/year-dark.svg?v=b09e80bf"><img src="generated/year-light.svg?v=542d34d0" alt="Contributions over the past year" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-gallery-dark.svg?v=fa0ee676"><img src="assets/h-gallery-light.svg?v=df6e154a" alt="The gallery" width="830"></picture></h3>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-dark.svg?v=921b5b74"><img src="assets/gallery-light.svg?v=462d2c0f" alt="ASCII gallery: knight, koi, El waving, campfire" width="830"></picture></p>
@@ -31,12 +31,12 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=55517467"><img src="generated/ticker-light.svg?v=d31b07e7" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
-  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=abb9ad4d"><img src="generated/repo-1-light.svg?v=094f42b6" alt="ariadne" width="412"></picture></a>
-  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=cf4c7ee0"><img src="generated/repo-2-light.svg?v=9a50f646" alt="my-portfolio" width="412"></picture></a>
+  <a href="https://github.com/malemanape/squad-select"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=48c5bb6a"><img src="generated/repo-1-light.svg?v=ec18bfa9" alt="squad-select" width="412"></picture></a>
+  <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=73a33ffe"><img src="generated/repo-2-light.svg?v=a6466724" alt="ariadne" width="412"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=f22cbb10"><img src="generated/repo-3-light.svg?v=0a8ceb4f" alt="hapag" width="412"></picture></a>
-  <a href="https://github.com/malemanape/ka-dugo"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=7237986d"><img src="generated/repo-4-light.svg?v=6b929a62" alt="ka-dugo" width="412"></picture></a>
+  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=5e4093e3"><img src="generated/repo-3-light.svg?v=856f47a9" alt="my-portfolio" width="412"></picture></a>
+  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=a2131919"><img src="generated/repo-4-light.svg?v=76f21c9b" alt="hapag" width="412"></picture></a>
 </p>
 
 

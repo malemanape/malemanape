@@ -1,10 +1,10 @@
 {
   "latest_repo": {
-    "value": "ariadne",
-    "note": "Follow the thread through any codebase. Paste a GitHub repo, explore its code as an interactive graph, and ask questions that light up the path."
+    "value": "squad-select",
+    "note": "Turn your friend group into a retro pixel-RPG rival intro, synced to the beat of any song."
   },
   "this_week": {
-    "value": "93 contributions",
-    "note": "Active 2 of the last 7 days"
+    "value": "94 contributions",
+    "note": "Active 3 of the last 7 days"
   }
 }

@@ -31,12 +31,12 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=5b9e8eb5"><img src="generated/ticker-light.svg?v=e89144c4" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
-  <a href="https://github.com/malemanape/squad-select"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=a0040a43"><img src="generated/repo-1-light.svg?v=7f8e322b" alt="squad-select" width="412"></picture></a>
+  <a href="https://github.com/malemanape/squad-select"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=18aa95f3"><img src="generated/repo-1-light.svg?v=9006f9fd" alt="squad-select" width="412"></picture></a>
   <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=4c769c3c"><img src="generated/repo-2-light.svg?v=8856d186" alt="ariadne" width="412"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=5e4093e3"><img src="generated/repo-3-light.svg?v=856f47a9" alt="my-portfolio" width="412"></picture></a>
-  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=a2131919"><img src="generated/repo-4-light.svg?v=76f21c9b" alt="hapag" width="412"></picture></a>
+  <a href="https://github.com/malemanape/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-3-dark.svg?v=c1bbd586"><img src="generated/repo-3-light.svg?v=f89d2c5f" alt="my-portfolio" width="412"></picture></a>
+  <a href="https://github.com/malemanape/hapag"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-4-dark.svg?v=ba438791"><img src="generated/repo-4-light.svg?v=c2940686" alt="hapag" width="412"></picture></a>
 </p>
 
 

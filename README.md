@@ -29,7 +29,7 @@ Hi, I'm **El**. I build web apps front to back, write lore and power systems on 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-dark.svg?v=921b5b74"><img src="assets/gallery-light.svg?v=462d2c0f" alt="ASCII gallery: knight, koi, El waving, campfire" width="830"></picture></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg?v=4f0ceaf0"><img src="assets/h-activity-light.svg?v=751602b1" alt="Recent activity" width="830"></picture></h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=13b1f42c"><img src="generated/ticker-light.svg?v=ee0adccc" alt="Latest pushes" width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/ticker-dark.svg?v=8c86a185"><img src="generated/ticker-light.svg?v=d098bb10" alt="Latest pushes" width="830"></picture></p>
 <p align="center">
   <a href="https://github.com/malemanape/squad-select"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-1-dark.svg?v=84bc918e"><img src="generated/repo-1-light.svg?v=65cdbbac" alt="squad-select" width="412"></picture></a>
   <a href="https://github.com/malemanape/ariadne"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/repo-2-dark.svg?v=9c820b33"><img src="generated/repo-2-light.svg?v=a8c79e83" alt="ariadne" width="412"></picture></a>
